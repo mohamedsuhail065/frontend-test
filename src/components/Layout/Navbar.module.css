@@ -1,0 +1,223 @@
+.navbarWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  z-index: 2;
+}
+
+.topBar {
+  background: #ff5000;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-family: "Field Gothic", sans-serif;
+  margin: 8px 16px;
+  border-radius: 50px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 16px 16px 0;
+  position: relative;
+}
+
+.navLeft,
+.navRight {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navLeft {
+  border: 1px solid #ff5000;
+  background: transparent;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navTitle {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.leftBtn {
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 8px;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.navBtn {
+  border: 1px solid #ff5000;
+  background: transparent;
+  padding: 8px 0;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.cartCount {
+  font-weight: bold;
+  border: 1px solid #ff5000;
+  border-radius: 50%;
+  padding: 8px 12px;
+}
+
+@media (max-width: 1024px) {
+  .navbarWrapper {
+    padding: 16px 12px;
+  }
+
+  .navbar {
+    margin: 12px 8px 0;
+  }
+
+  .navLeft,
+  .navRight {
+    gap: 12px;
+  }
+
+  .leftBtn,
+  .navBtn {
+    font-size: 14px;
+  }
+
+  .topBar {
+    font-size: 12px;
+    margin: 6px 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbarWrapper {
+    position: absolute;
+    padding: 10px 8px;
+  }
+
+  .navImg{
+    width: 66%;
+    margin-left: 52px;
+  }
+
+  .topBar {
+    font-size: 11px;
+    padding: 8px;
+    margin: 4px 4px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 4px 0;
+  }
+
+  .navTitle {
+    position: static; /* logo becomes normal block */
+    transform: none;
+    order: -1; /* logo on top */
+    margin-bottom: 4px;
+  }
+
+  .navLeft,
+  .navRight {
+    border-radius: 24px;
+    gap: 8px;
+  }
+
+  .leftBtn,
+  .navBtn {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+
+  .cartCount {
+    padding: 4px 8px;
+  }
+}
+
+/* existing desktop styles stay as before */
+
+/* hamburger base (hidden on desktop) */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  width: 32px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.burger span {
+  height: 2px;
+  width: 100%;
+  background: #ff5000;
+  border-radius: 2px;
+}
+
+/* mobile dropdown */
+.mobileMenu {
+  display: none; /* default, overridden in mobile media query */
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: space-between;
+  }
+
+  .navLeft,
+  .navRight {
+    display: none; /* hide desktop links */
+  }
+
+  .navTitle {
+    position: static;
+    transform: none;
+  }
+
+  .burger {
+    display: flex;
+    left:130;
+    top:-41;
+    position: relative;
+  }
+
+  .mobileMenu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #fff;
+    margin: 8px 16px 0;
+    padding: 12px 16px 16px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .mobileItem {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 8px 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #ff5000;
+    font-family: "Field Gothic", sans-serif;
+  }
+}

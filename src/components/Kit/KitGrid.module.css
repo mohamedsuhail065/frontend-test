@@ -1,0 +1,66 @@
+.section {
+  padding: 60px 64px;
+  background: #fff;
+  width: 95%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.title {
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-family: "Harmonia Sans W01 ", sans-serif;
+  color: #ff5000;
+}
+
+.viewAll {
+  max-width: 320px;
+  padding: 6px 32px;
+  background: #fff;
+  border: 2px solid #ff4b00;
+  border-radius: 50px;
+  color: #ff4b00;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.viewAll:hover {
+  background: #ff4b00;
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 60px 30px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

@@ -1,0 +1,33 @@
+@font-face {
+  font-family: "Field Gothic";
+  src: url("./FieldGothicTEST-No.61.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Field Gothic";
+  src: url("./FieldGothicTEST-No.63.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Harmonia Sans W01";
+  src: url("./Harmonia\ Sans\ W01\ Bold.woff") format("woff"),
+    url("./Harmonia\ Sans\ W01\ Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Harmonia Sans W01";
+  src: url("./Harmonia\ Sans\ W01\ Regular.woff") format("woff"),
+    url("./Harmonia\ Sans\ W01\ Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

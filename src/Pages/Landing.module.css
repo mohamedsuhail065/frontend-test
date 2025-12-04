@@ -1,0 +1,20 @@
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #ffffff;
+  flex-direction: column;
+}
+
+.frame {
+  width: 95%;
+  max-width: 1700px;
+  border: 1px solid #ff4800;
+  border-radius: 25px;
+  margin-top: 20px;
+  overflow: hidden;         
+  position: relative;   
+  margin-left: 35px;    
+}

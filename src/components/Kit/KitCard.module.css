@@ -1,0 +1,86 @@
+.card {
+  background: #fff;
+  border-radius: 8px;
+  text-align: left;
+  transition: 0.2s ease;
+  cursor: pointer;
+  height: 100%; /* already there, good */
+  display: flex;
+  flex-direction: column;
+  padding: 2px;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.discount {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ff5000;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 428px; /* pick a value that looks like design */
+  /* or: aspect-ratio: 3 / 4; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 1px solid #ff5000;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* or 'cover' if you want full bleed */
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: #000;
+  text-transform: uppercase;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.description {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 15px;
+  color: #ff5000;
+  margin-bottom: 14px;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.pricing {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.originalPrice {
+  font-size: 14px;
+  color: #111;
+  text-decoration: line-through;
+}
+

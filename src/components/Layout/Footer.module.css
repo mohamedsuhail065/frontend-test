@@ -1,0 +1,191 @@
+.footer {
+  width: 100%;
+  margin: 80px 0 0 0;
+  background: #ff5000;
+}
+
+.vipSection {
+  margin: 0 80px 0 80px;
+  background: #fff;
+  border-radius: 28px;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  transform: translateY(-60px);
+  border: 1px solid #ff5000;
+}
+
+.vipContent {
+  padding-right: 20px;
+}
+
+.vipTitle {
+  font-size: 48px;
+  font-weight: 800;
+  color: #ff5000;
+  margin: 0 0 16px 0;
+  line-height: 1.1;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.vipSubtitle {
+  font-size: 14px;
+  color: #ff5000;
+  margin: 0;
+  line-height: 1.5;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.vipForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inputGroup {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.input {
+  padding: 16px 24px;
+  border: 1px solid #ff5000;
+  border-radius: 50px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.input::placeholder {
+  color: #ff5015;
+}
+
+.input:focus {
+  border-color: #ff5000;
+}
+
+.signupBtn {
+  padding: 18px 32px;
+  background: #ff5000;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.signupBtn:hover {
+  background: #ff5000;
+}
+
+.privacyNote {
+  font-size: 14px;
+  color: #ff5000;
+  margin: 0;
+  text-align: center;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.footerLinks {
+  width: 90%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+  color: #fff;
+  margin-left: 120px;
+}
+
+.linkColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.columnTitle {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+  letter-spacing: 0.5px;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.footerLink {
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  transition: opacity 0.3s ease;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.footerLink:hover {
+  opacity: 0.7;
+}
+
+.socialColumn {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.socialIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+}
+
+.socialIcon:hover {
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .vipSection {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 40px;
+  }
+
+  .vipTitle {
+    font-size: 36px;
+  }
+
+  .inputGroup {
+    grid-template-columns: 1fr;
+  }
+
+  .footerLinks {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    width: 122%;
+  }
+  .vipSection {
+    padding: 30px 20px;
+  }
+
+  .vipTitle {
+    font-size: 28px;
+  }
+
+  .footerLinks {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 45px;
+  }
+}

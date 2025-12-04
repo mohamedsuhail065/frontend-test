@@ -1,0 +1,152 @@
+.heroWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 92px 0px;
+  width: 200%;
+  overflow: hidden;
+  margin-top: 430px;
+}
+
+.heroLeft {
+  width: 45%;
+  margin-top: -40px;
+}
+
+.heroTitle {
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1.05;
+  color: #ff4800;
+  margin-bottom: 20px;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.heroDescription {
+  font-size: 17px;
+  line-height: 1.5;
+  max-width: 410px;
+  color: #222;
+  margin-bottom: 24px;
+  font-family: "Field Gothic", sans-serif;
+}
+
+.heroBtn {
+  padding: 6px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ff5000;
+  background: white;
+  border: 1px solid #ff5000;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Harmonia Sans W01", sans-serif;
+}
+
+.heroBtn:hover {
+  background: #ff5000;
+  color: white;
+}
+
+.heroRight {
+  width: 55%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.heroImage {
+  width: 50%;
+  margin-right: 92px;
+  margin-top: -7px;
+  object-fit: cover;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 45%;
+}
+
+.heroImageDiv {
+  flex-direction: row;
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 18px;
+}
+
+.heroImages {
+  width: 300px;
+  margin: 0 10px;
+}
+
+@media (max-width: 1024px) {
+  .heroImage {
+    width: 57%;
+    margin-right: 0;
+  }
+
+  .heroWrapper {
+    padding: 60px 40px 40px;
+  }
+
+  .heroTitle {
+    font-size: 46px;
+  }
+
+  .heroDescription {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .heroImage {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-top: 16px;
+  }
+
+  .heroWrapper {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 16px 8px;
+    margin-top: 50px;
+  }
+
+  .heroLeft {
+    margin-top: 124px;
+    margin-left: 122px;
+  }
+
+  .heroTitle {
+    font-size: 32px;
+  }
+
+  .heroDescription {
+    font-size: 15px;
+    max-width: 100%;
+  }
+
+  .heroBtn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  .heroImageDiv {
+    margin-left: 69px;
+  }
+}
