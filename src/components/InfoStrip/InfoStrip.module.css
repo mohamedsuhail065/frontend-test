@@ -270,7 +270,6 @@
   opacity: 1;
 }
 
-/* Responsive */
 @media (max-width: 968px) {
   .logoGrid {
     gap: 40px;
@@ -291,7 +290,6 @@
   }
 }
 
-/* Responsive */
 @media (max-width: 968px) {
   .infoStrip2 {
     grid-template-columns: 1fr;

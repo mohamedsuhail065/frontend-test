@@ -19,7 +19,6 @@ export default function ProductCard({ name, description, price, image }: Product
       <p className={styles.description}>{description}</p>
       <p className={styles.price}>{price}</p>
 
-      {/* OPTIONAL COLOR DOTS PLACEHOLDER */}
       <div className={styles.dots}>
         <span />
         <span />

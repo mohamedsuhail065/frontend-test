@@ -65,7 +65,6 @@ export default function ProductGrid({ title, products }: ProductGridProps) {
         </div>
 
         <div className={styles.grid}>
-          {/* LEFT BIG CARD */}
           <div className={styles.bigCard}>
             <img
               src={leftImage}
@@ -77,7 +76,6 @@ export default function ProductGrid({ title, products }: ProductGridProps) {
 
           </div>
 
-          {/* RIGHT SIDE PRODUCTS */}
           {products.map((product) => (
             <ProductCard key={product.id} {...product} />
           ))}

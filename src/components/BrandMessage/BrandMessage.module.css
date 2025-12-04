@@ -89,7 +89,6 @@
   color: #fff;
 }
 
-/* Responsive */
 @media (max-width: 968px) {
   .plumpSection {
     grid-template-columns: 1fr;
@@ -195,7 +194,6 @@
   display: block;
 }
 
-/* Responsive */
 @media (max-width: 1200px) {
   .instagramGrid {
     grid-template-columns: repeat(3, 1fr);

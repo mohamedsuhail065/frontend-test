@@ -1,4 +1,4 @@
-/* ProductCard.module.css */
+
 .card {
   background: #fff;
   border-radius: 26px;
@@ -6,7 +6,7 @@
   text-align: left;
   transition: 0.2s ease;
   cursor: pointer;
-  height: 100%; /* already there, good */
+  height: 100%; 
   display: flex;
   flex-direction: column;
 }
@@ -15,12 +15,10 @@
   transform: translateY(-4px);
 }
 
-/* IMAGE */
-/* ProductCard.module.css */
+
 .imageWrapper {
   width: 100%;
-  height: 428px; /* pick a value that looks like design */
-  /* or: aspect-ratio: 3 / 4; */
+  height: 428px; 
   display: flex;
   align-items: center;
   justify-content: center;
@@ -33,10 +31,10 @@
 .image {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* or 'cover' if you want full bleed */
+  object-fit: contain; 
 }
 
-/* TEXT */
+
 .name {
   font-size: 15px;
   font-weight: 800;
@@ -72,7 +70,6 @@
   border-radius: 50%;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .card {
     padding: 18px;
